@@ -1,0 +1,60 @@
+﻿Part,Type,Qty,Unit price,Line total,Link,Vendor,Funding,Notes
+"NEMA 17 stepper motor, 40 mm, 1.7 A, 0.45 Nm",Part,8,$5.13 ,$41.04 ,https://www.aliexpress.us/item/2251832836878274.html,AliExpress,Already own,"2 per rod module. Already owned, so no shipping is counted. Check yours have a 5 mm shaft at least 24 mm long and are rated about 1.7 A"
+"GT2 pulley, 20 tooth, 5 mm bore, 10 pack",Part,1,$2.99 ,$2.99 ,https://www.aliexpress.us/item/3256808431990568.html,AliExpress,Grant,"Choose 5mm, 6mm width, 10pcs. 8 needed"
+"GT2 pulley, 20 tooth, 8 mm bore, 5 pack",Part,1,$3.45 ,$3.45 ,https://www.aliexpress.us/item/3256808431990568.html,AliExpress,Grant,"Choose 8mm, 6mm width, 5pcs. 4 needed"
+"GT2 idler, 20 tooth, 5 mm bore, 5 pack",Part,1,$3.01 ,$3.01 ,https://www.aliexpress.us/item/3256805045223614.html,AliExpress,Grant,"Choose 5PCS, 6MM 20T 5MM. 4 needed"
+"GT2 open belt, 6 mm wide, 5 m",Part,1,$3.71 ,$3.71 ,https://www.aliexpress.us/item/3256808277664718.html,AliExpress,Grant,"Choose 6mm, 5 meters. 4 m needed"
+"GT2 closed belt, 158 mm, 6 mm wide",Part,4,$1.54 ,$6.16 ,https://www.aliexpress.us/item/3256807338029262.html,AliExpress,Grant,Choose 1pcs 158mm
+"MGN12 rail, 350 mm, with MGN12H block",Part,4,$18.91 ,$75.64 ,https://www.aliexpress.us/item/3256808316036523.html,AliExpress,Grant,"Choose 350mm, MGN12H. The page opens on a cheaper option that is a block with no rail"
+"608ZZ bearing, 10 pack",Part,1,$3.55 ,$3.55 ,https://www.aliexpress.us/item/3256811824930267.html,AliExpress,Grant,8 needed
+"8 mm steel shaft, 300 mm",Part,1,$7.02 ,$7.02 ,https://www.aliexpress.us/item/3256806507122877.html,AliExpress,Grant,"Choose 300mm. Cut into four 54 mm pieces. Hardened, so use a cutoff wheel"
+"8 mm shaft collar, 5 pack",Part,1,$2.04 ,$2.04 ,https://www.aliexpress.us/item/2251832644590462.html,AliExpress,Grant,4 needed
+"2020 extrusion, 400 mm, 4 pack",Part,1,$33.72 ,$33.72 ,https://www.aliexpress.us/item/3256804642902887.html,AliExpress,Grant,"Choose 400mm, 2020 Black V-slot. One under each drive, no cutting"
+"M5 T-nut, 20 series, 50 pack",Part,1,$3.59 ,$3.59 ,https://www.aliexpress.us/item/3256807696713283.html,AliExpress,Grant,Choose 20 - M5 (50pcs). About 32 needed
+"M3 T-nut, 20 series, 50 pack",Part,1,$3.55 ,$3.55 ,https://www.aliexpress.us/item/3256807696713283.html,AliExpress,Grant,Choose 20 - M3 (50pcs). About 28 needed for the rails
+"M5 x 10 mm button head screw, 10 pack",Part,1,$2.01 ,$2.01 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,"4 needed, slide switch brackets"
+"M5 x 25 mm button head screw, 10 pack",Part,3,$2.57 ,$7.71 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,"28 needed. 12 for plywood to extrusion, 16 for motor and idler plates"
+"M5 x 35 mm button head screw, 10 pack",Part,1,$2.93 ,$2.93 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,"4 needed, idler axles"
+"M4 x 20 mm button head screw, 20 pack",Part,1,$2.65 ,$2.65 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,16 needed for the handle clamps. The 4 spares hold the power supply down
+"M3 x 8 mm button head screw, 50 pack",Part,2,$2.24 ,$4.48 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,"84 needed for motors, rails, rail blocks and belt clamps"
+"M2 x 10 mm button head screw, 100 pack",Part,1,$1.96 ,$1.96 ,https://www.aliexpress.us/item/3256807252524598.html,AliExpress,Grant,"8 needed, microswitches. They screw straight into the printed bracket"
+"M5 washer, 100 pack",Part,1,$2.93 ,$2.93 ,https://www.aliexpress.us/item/3256809203795580.html,AliExpress,Grant,Choose 100pcs M5. 24 needed
+"Hex nut kit, M2 to M8",Part,1,$7.99 ,$7.99 ,https://a.co/d/0gWBfldm,Amazon,Grant,4 M5 and 16 M4 needed
+"ESP32 DevKitC V4, 38 pin",Part,2,$5.31 ,$10.62 ,https://www.aliexpress.us/item/3256801652416899.html,AliExpress,Grant,"Choose ESP32-2D. Must be a WROOM module, not WROVER"
+"TMC2209 driver with heatsink, 10 pack",Part,1,$33.54 ,$33.54 ,https://www.aliexpress.us/item/3256812904785930.html,AliExpress,Grant,Choose 10Pcs TMC2209. 8 needed plus 2 spares. Shipping is extra
+"Perfboard, 100 x 150 mm, 2 pack",Part,1,$7.99 ,$7.99 ,https://a.co/d/0gww9bhn,Amazon,Grant,One per ESP32
+"Female header, 20 pin, 10 pack",Part,1,$5.30 ,$5.30 ,https://www.aliexpress.us/item/3256803424019097.html,AliExpress,Grant,"Choose 20Pin Female 10Pcs. 4 needed for the ESP32 sockets, which use 19 pins"
+"Female header, 8 pin, 10 pack",Part,2,$4.07 ,$8.14 ,https://www.aliexpress.us/item/3256803424019097.html,AliExpress,Grant,Choose 8Pin Female 10Pcs. 16 needed for the driver sockets
+"Capacitor, 100 uF, 50 V, 40 pack",Part,1,$3.29 ,$3.29 ,https://www.aliexpress.us/item/3256811625053645.html,AliExpress,Grant,Choose 50V 100UF 40PCS. 8 needed
+"Resistor, 10k, 100 pack",Part,1,$1.16 ,$1.16 ,https://www.aliexpress.us/item/3256807353528247.html,AliExpress,Grant,Choose 10K. 10 needed
+"XH 2.54 mm connector, 4 pin, 5 sets",Part,2,$2.85 ,$5.70 ,https://www.aliexpress.us/item/3256811824613057.html,AliExpress,Grant,"Choose XH 2.54MM, 4P. 8 needed for the motors. Check the lead thickness suits 1.4 A"
+"Pluggable screw terminal, 2 pin, 5 sets",Part,1,$3.25 ,$3.25 ,https://www.aliexpress.us/item/3256813055930004.html,AliExpress,Grant,"Choose Straight Plug 5SET, 2P. Board power and stop sense"
+"Pluggable screw terminal, 3 pin, 5 sets",Part,2,$3.75 ,$7.50 ,https://www.aliexpress.us/item/3256813055930004.html,AliExpress,Grant,"Choose Straight Plug 5SET, 3P. Homing sensors and board link"
+"Microswitch with lever, 5 pack",Part,1,$2.21 ,$2.21 ,https://www.aliexpress.us/item/3256806984386024.html,AliExpress,Grant,"4 needed, slide homing"
+"A3144 Hall sensor, 5 pack",Part,1,$1.90 ,$1.90 ,https://www.aliexpress.us/item/3256811636612702.html,AliExpress,Grant,"Choose 5 pieces. 4 needed. Power these from 5 V, with the 10k pull-up to 3.3 V"
+"Magnet, 5 x 3 mm, 50 pack",Part,1,$3.79 ,$3.79 ,https://www.aliexpress.us/item/3256811594988797.html,AliExpress,Grant,"4 needed, spin homing"
+"Fan, 80 mm, 24 V",Part,1,$3.81 ,$3.81 ,https://www.aliexpress.us/item/3256811740735737.html,AliExpress,Grant,Choose 24V. Cools the motor drivers
+Mean Well LRS-350-24 power supply,Part,1,$28.89 ,$28.89 ,https://www.aliexpress.us/item/3256811630499055.html,AliExpress,Grant,"Choose LRS-350-24. 24 V, 350 W. Shipping is extra. Set its input switch to 115 V before plugging it in"
+"24 V to 5 V converter, 3 A",Part,1,$1.94 ,$1.94 ,https://www.aliexpress.us/item/3256807056812061.html,AliExpress,Grant,"Powers both ESP32 boards. Its output is probably two USB sockets, so solder the 5 V wires to the socket pins"
+"Emergency stop with box, 1NO 1NC",Part,1,$9.02 ,$9.02 ,https://www.aliexpress.us/item/3256813354399899.html,AliExpress,Grant,"Rated 10 A, so it switches the relay below and not the motor power directly"
+"Relay, 24 V coil, 40 A, with socket",Part,1,$4.09 ,$4.09 ,https://www.aliexpress.us/item/3256806592849443.html,AliExpress,Grant,Choose 24V 4 PIN with base. Cuts motor power when the emergency stop is pressed
+"Inline fuse holder, 14 AWG",Part,3,$2.27 ,$6.81 ,https://www.aliexpress.us/item/3256802467530536.html,AliExpress,Grant,"Choose Medium, 14AWG, No Fuse"
+"Blade fuse kit, medium, 50 pieces",Part,1,$7.81 ,$7.81 ,https://www.aliexpress.us/item/3256804534541075.html,AliExpress,Grant,Choose 50 pcs Medium. Uses two 7.5 A and one 2 A
+"Grounded power cord, 14 AWG, open end, 6 ft",Part,1,$11.99 ,$11.99 ,https://a.co/d/01j0DS00,Amazon,Grant,
+"Red and black wire, 14 AWG, 1 m",Part,1,$3.75 ,$3.75 ,https://www.aliexpress.us/item/3256808222999562.html,AliExpress,Grant,"Choose 2Pin Black-Red, 1M, 14AWG. Supply, relay and fuses"
+"Red and black wire, 16 AWG, 1 m",Part,1,$2.89 ,$2.89 ,https://www.aliexpress.us/item/3256808222999562.html,AliExpress,Grant,"Choose 2Pin Black-Red, 1M, 16AWG. Fuses to boards"
+"Red and black wire, 20 AWG, 1 m",Part,1,$1.75 ,$1.75 ,https://www.aliexpress.us/item/3256808222999562.html,AliExpress,Grant,"Choose 2Pin Black-Red, 1M, 20AWG. 5 V supply"
+"Hook-up wire kit, 24 AWG, 5 colors",Part,1,$25.56 ,$25.56 ,https://www.aliexpress.us/item/3256805263956114.html,AliExpress,Grant,"Choose 24AWG 20m x5 rolls. For all motor, sensor and signal wiring. About 88 m of 100 m goes to motors and sensors, so measure before cutting"
+"Heat shrink kit, 127 pieces",Part,1,$2.55 ,$2.55 ,https://www.aliexpress.us/item/3256813069133127.html,AliExpress,Grant,
+"Fork terminals, insulated, small pack",Local store,1,$4.00 ,$4.00 ,https://www.homedepot.com/p/Gardner-Bender-16-14-AWG-4-6-Stud-Spade-Terminal-Vinyl-Blue-10-Pack-15-113/205846650,Home Depot,Grant,"Estimate. For the power supply screws, 14 to 16 AWG wire. Check the size against the supply. Needs a basic crimping tool"
+"Cable clips, 20 pack",Part,1,$3.18 ,$3.18 ,https://www.aliexpress.us/item/3256804467550600.html,AliExpress,Grant,Keep cables clear of the belts
+"EMEET C60E webcam, 1080p 60 fps",Part,1,$39.19 ,$39.19 ,https://www.aliexpress.us/item/3256806516376793.html,AliExpress,Grant,"Choose Webcam 4K. 73 degree view at 60 fps still covers the field, with under 1 in to spare"
+"USB extension cable, 3 m",Part,1,$18.33 ,$18.33 ,https://www.aliexpress.us/item/3256812279176369.html,AliExpress,Paying myself,Choose 3m
+"PETG filament, black, 1 kg",3D printed,1,$10.59 ,$10.59 ,https://www.aliexpress.us/item/3256802188580472.html,AliExpress,Paying myself,"Choose PETG Black. Makes all the printed parts, listed on the Print and cut sheet. Shipping is extra"
+"Plywood, 3/4 in, 4 x 4 ft",Local store,1,$52.00 ,$52.00 ,https://www.homedepot.com/b/Lumber-Composites-Plywood/4/3-4/4/N-5yc1vZbqm7Z1z0mcp0Z1z0mcphZ1z0mcq7,Home Depot,Paying myself,"Estimate, listings run about $41 to $52. Choose the B/C project panel. Cut to 46.5 x 43.3 in. The leftover strip makes the two camera frame gussets"
+"2x4 lumber, 8 ft",Local store,1,$4.65 ,$4.65 ,https://www.homedepot.com/b/Lumber-Composites-Dimensional-Lumber/2x4/8-ft/N-5yc1vZc3tcZ1z0ywxvZ1z1rkql,Home Depot,Grant,"Estimate. Only 2 ft needed, for four 6 in corner blocks"
+"2x2 lumber, 8 ft",Local store,2,$3.14 ,$6.28 ,https://www.homedepot.com/p/2-in-x-2-in-x-8-ft-Furring-Strip-Board-165360/202076422,Home Depot,Grant,"Estimate. Camera frame posts, beam and braces. Pick straight pieces"
+Wood glue,Local store,1,$3.98 ,$3.98 ,https://www.homedepot.com/p/Titebond-8-oz-Original-Wood-Glue-5063/202180088,Home Depot,Grant,Estimate. 8 oz bottle. Corner blocks and camera frame
+"Wood screws, #8 x 2 in, small box",Local store,1,$11.97 ,$11.97 ,https://www.homedepot.com/p/Grip-Rite-8-x-2-in-2-Phillips-Bugle-Head-Coarse-Thread-Coated-Exterior-Wood-Screws-1-lb-Box-PTN2S1/100197689,Home Depot,Grant,"Estimate. 1 lb box. About 40 needed. 16 for corner blocks, the rest for the camera frame"
+"Wood screws, #4 x 1 in, small box",Local store,1,$6.49 ,$6.49 ,https://www.lowes.com/pd/Hillman-4-x-1-in-Silver-Zinc-Plated-Flat-Interior-Exterior-Wood-Screws-100-Count/4437903,Lowe's,Grant,"Estimate. Box of 100. About 30 needed, circuit boards and electronics"
+AliExpress shipping,Shipping,1,$30.81 ,$30.81 ,,AliExpress,Grant,"Quoted: power supply 16.70, filament 8.70, TMC2209 5.41. Motors are already owned. Most other items ship free over $10. Confirm in the cart"
